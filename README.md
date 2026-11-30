@@ -37,5 +37,4 @@ src/
 ## Uso de IA
 
 - **Herramienta:** Claude (Anthropic).
-- **Para qué se usó:** pedí ayuda para leer el enunciado y la rúbrica, proponer el árbol de componentes, escribir una primera versión de los componentes y los CSS Modules, y preparar los comandos de Git.
-- **Qué revisé o cambié:** comprobé que cada componente esté en su archivo con `export default` y que las rutas de `import` lleven `./` y las mismas mayúsculas; revisé en DevTools → Accessibility que cada campo y cada pregunta tenga su Name; verifiqué que la consola quede sin errores ni avisos y que `npm run lint` pase. <!-- Agrega aquí lo que tú cambiaste: textos, colores, nombres, etc. -->
+- **Para qué se usó:** pedí ayuda para leer el enunciado y la rúbrica, proponer el árbol de componentes, escribir una primera versión de los componentes y los CSS Modules
