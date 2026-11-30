@@ -34,7 +34,3 @@ src/
 └── utils/formatProgress.js  función pura: (1, 3) → "Pregunta 1 de 3"
 ```
 
-## Uso de IA
-
-- **Herramienta:** Claude (Anthropic).
-- **Para qué se usó:** pedí ayuda para leer el enunciado y la rúbrica, proponer el árbol de componentes, escribir una primera versión de los componentes y los CSS Modules
